@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "FORMA — пространство, в котором хочется жить",
+      "hasCanvas": false,
+      "bodyTextLen": 4882,
+      "bodyTextHash": "47977a86709d8a014bb1f0917c3d2c98e4ac45591c8eb0e7835e9ef56c42ac45",
+      "bodyTextPrefix": "К содержанию FORMA О студии Услуги Проекты Этапы работы Контакты",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "FORMA — пространство, в котором хочется жить",
+      "hasCanvas": false,
+      "bodyTextLen": 4833,
+      "bodyTextHash": "e214ebc9a87cab242e1198779e3b168c0b5031a4730418009158e6726e3da534",
+      "bodyTextPrefix": "К содержанию FORMA Открыть меню Гостиная · демонстрационная конц",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
